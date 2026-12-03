@@ -37,8 +37,10 @@
 
 | Repository | Description |
 |---|---|
-| [**UFMG**](https://github.com/Viniciustda/UFMG) | Code, notebooks and reports from my Computer Science courses: compilers, operating systems, networks, AI, cybersecurity, robotics and games. |
+| [**UFMG**](https://github.com/Viniciustda/UFMG) | Code, notebooks and reports from my Computer Science courses: compilers, operating systems, networks, AI, cybersecurity, robotics, mobile robotics and games. |
 | [**KEYSUAV**](https://github.com/Viniciustda/KEYSUAV) | ns-3 implementation of the KEYSUAV research (UAV networks resilient to MiM attacks). |
+| [**uav-map-sharing-3d**](https://github.com/Viniciustda/uav-map-sharing-3d) | Cooperative navigation of three drones that share LiDAR voxel maps in CoppeliaSim, with A* planning and safety margins for map alignment errors. |
+| [**KdVan**](https://github.com/Viniciustda/KdVan) | MVP of a school van app with live tracking, absence notices and optimized routes (React Native, TypeScript, Supabase). Team project. |
 | [**Contra-Diction**](https://github.com/Viniciustda/Contra-Diction) | 2D action platformer in C++ with SDL2 and OpenGL. |
 | [**Vinicius-Trindade**](https://github.com/Viniciustda/Vinicius-Trindade) | My bilingual portfolio, built with Astro and Tailwind. |
 
@@ -59,6 +61,10 @@
   <img src="https://img.shields.io/badge/SDL2%20%2B%20OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="SDL2 + OpenGL">
   <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/ROS-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS">
+  <img src="https://img.shields.io/badge/CoppeliaSim-E5532D?style=flat-square" alt="CoppeliaSim">
   <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
 </p>
 
